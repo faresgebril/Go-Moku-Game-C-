@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1701688920 source:d:\c language\go-moku\main.c
+	<stdio.h>
+	<stdlib.h>
+
