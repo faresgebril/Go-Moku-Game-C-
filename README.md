@@ -1,0 +1,2 @@
+# Go-Moku-Game-C-
+Go Moku is a two player grid based game where players take turns placing their markers (‘X’ and ‘O’) on a customizable board. Players input row and column numbers to make their moves, and the game checks for valid placements. The first player to align five markers in a row vertically, horizontally, or diagonally wins. The game includes random selection of the starting player, board size customization, invalid move detection, and clear winner or draw announcements for an enjoyable, user friendly experience.
